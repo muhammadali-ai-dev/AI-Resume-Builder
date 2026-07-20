@@ -1,0 +1,33 @@
+{
+  "name": "ai-resume-builder",
+  "version": "1.0.0",
+  "description": "Professional AI-powered resume builder with multiple templates and ATS optimization",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "serve": "npx http-server -p 8000 -o"
+  },
+  "keywords": [
+    "resume",
+    "cv",
+    "resume-builder",
+    "ai",
+    "ats",
+    "job-search",
+    "career",
+    "pdf-generator"
+  ],
+  "author": "AI Resume Builder Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ai-resume-builder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/ai-resume-builder/issues"
+  },
+  "homepage": "https://github.com/yourusername/ai-resume-builder#readme",
+  "devDependencies": {},
+  "dependencies": {}
+}
